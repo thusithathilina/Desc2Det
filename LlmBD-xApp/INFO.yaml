@@ -1,0 +1,22 @@
+---
+project: 'llm-bd-xapp'
+project_creation_date: '2025-8-25'
+project_category: ''
+lifecycle_state: 'Incubation'
+issue_tracking:
+    type: 'Github'
+    url: 'REDACT'
+    key: 'REDACT'
+mailing_list:
+    type: 'groups.io'
+    url: 'https://lists.o-ran-sc.org/g/main'
+    tag: '[]'
+repositories:
+    - REDACT
+committers:
+    - name: 'Anonymous'
+      email: 'anonymous'
+      company: 'Anonymous'
+      id: 'Anonymous'
+      timezone: 'N/A'
+
