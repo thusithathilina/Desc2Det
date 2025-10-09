@@ -14,3 +14,19 @@ This repo contains the artefacts for paper "From Description to Detection: LLM b
 3. Then run like a normal python script e.g. `python3 detection_script.py`
 4. By default this will run the detection for Blind DoS attack. You can pass a command line argument to change the attack type e.g. `python3 detection_script.py null`
 5. Other support attacks `null, ddos, dimsi, hypo`
+
+
+## Publication
+Please cite our research papers if you develop any products and prototypes based on work:
+```
+@misc{Desc2Det,
+  title        = {From Description to Detection: LLM based Extendable O‑RAN Compliant Blind DoS Detection in 5G and Beyond},
+  author       = {Thusitha Dayaratne and Ngoc Duy Pham and Viet Vo and Shangqi Lai and Sharif Abuadbba and Hajime Suzuki and Xingliang Yuan and Carsten Rudolph},
+  year         = {2025},
+  eprint       = {arXiv:2510.06530},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CR},
+  note         = {Submitted Oct 2025},
+  doi          = {10.48550/arXiv.2510.06530}
+}
+```
